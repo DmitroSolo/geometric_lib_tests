@@ -24,4 +24,4 @@ jobs:
     
     - name: Run unit tests
       run: |
-        python -m unittest test_geometric_lib.py -v
+        python -m unittest tests/geometric_test.py -v
